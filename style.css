@@ -1,0 +1,107 @@
+*{
+margin:0;
+padding:0;
+box-sizing: border-box;
+}
+
+html,body{
+width: 100%;
+height: 100%;
+font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+main{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+}
+
+.card{
+    width: 30%;
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.top{
+    width: 90%;
+    height: 10%;
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.top .profilePic img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    padding: 2px;
+    border: 2px solid red;
+    border-bottom-color: #d62977ee;
+    border-left-color: #fd7309;
+}
+
+.middle {
+    width: 90%;
+    height: 70%;
+    object-fit: cover;
+    object-position: center;
+    margin-top: 20px;
+    overflow: hidden;
+}
+.middle .posted-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.heart {
+    position: absolute;
+    top:50%;
+    left: 50%;
+    font-size: 80px;
+    opacity: 0;
+    background-image: url(https://cdn.vectorstock.com/i/1000v/90/99/instagram-logo-background-vector-47279099.jpg);
+    background-size: cover;
+    background-clip: text; 
+    -webkit-background-clip: text;
+    color: transparent;
+    transform: translate(-50%, -50%) scale(0) rotate(40deg);
+    transition: all cubic-bezier(.66,.88,.69,1.34) 0.4s;
+}
+.bottom{
+    width: 90%;
+    height: 20%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    font-size: 2.5rem;
+}
+.bottom .left{
+    display: flex;
+}
+
+.liked{
+    display: none;
+    color:red;
+}
+.saved{
+    display: none;
+    color: black;
+}
+
+
+@media (max-width: 900px){
+    .card{
+    width: 100%;
+    height: 80%;
+    }
+}
